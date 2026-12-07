@@ -11,7 +11,7 @@ PACKAGES=(
   bluez bluez-utils blueman nvidia-open-dkms nvidia-utils \
   lib32-nvidia-utils linux-headers swaybg xorg-xwayland thunar \
   noto-fonts noto-fonts-emoji noto-fonts-cjk ttf-jetbrains-mono-nerd \
-  gvfs thunar-volman exfatprogs xdg-desktop-portal qbittorrent firefox \
+  gvfs thunar-volman exfatprogs xdg-desktop-portal qbittorrent librewolf \
   jre-openjdk
 )
 
